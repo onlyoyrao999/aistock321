@@ -5,8 +5,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "AI stocks beat Bitcoin over the next 12 months — earnings compound "
-    "every quarter, while Bitcoin waits for the next believer to show up."
+    "AI stocks beat Bitcoin over the next 12 months — selling picks for "
+    "the gold rush every quarter, while Bitcoin hopes the rush never ends."
 )
 
 
